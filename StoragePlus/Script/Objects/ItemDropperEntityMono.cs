@@ -1,5 +1,3 @@
-using I2.Loc;
-
 public class ItemDropperEntityMono : StorageConnectorEntityMono, IFilteringBuilding
 {
     public void Use()
@@ -35,7 +33,7 @@ public class ItemDropperEntityMono : StorageConnectorEntityMono, IFilteringBuild
         return false;
     }
 
-    public LocalizedString GetUITitle()
+    public string GetUITitle()
     {
         return "filtering";
     }
